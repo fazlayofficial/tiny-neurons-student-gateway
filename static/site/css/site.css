@@ -46,11 +46,12 @@ a{color:var(--fg);text-decoration-color:var(--red);text-decoration-thickness:2px
 .split-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.5rem 2rem;margin-bottom:1.8rem}.split-head h2{margin:0}
 
 .door .more{margin:.6rem 0 0}
-.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--fg);border-block:1px solid var(--fg)}
-.door{background:var(--bg);padding:2rem 1.6rem 2.2rem}.door:first-child{padding-left:0}.door:last-child{padding-right:0}
-.door h3{font-size:1.65rem;margin-bottom:.8rem}.door h3 a{color:var(--fg);text-decoration-color:var(--red);text-decoration-thickness:3px}.door h3 a:hover{color:var(--fg)}
+.doors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--fg);border-block:1px solid var(--fg)}
+.door{background:var(--bg);padding:2rem 1.3rem 2.2rem}.door:first-child{padding-left:0}.door:last-child{padding-right:0}
+.door h3{font-size:1.5rem;margin-bottom:.8rem}.door h3 a{color:var(--fg);text-decoration-color:var(--red);text-decoration-thickness:3px}.door h3 a:hover{color:var(--fg)}
 .door ul{list-style:none}.door li{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0}.door li span{font:600 1rem var(--head)}
-@media(max-width:860px){.doors{grid-template-columns:1fr}.door,.door:first-child,.door:last-child{padding:1.6rem 0}}
+@media(max-width:1180px){.doors{grid-template-columns:repeat(2,minmax(0,1fr))}.door:nth-child(odd){padding-left:0}.door:nth-child(even){padding-right:0}}
+@media(max-width:860px){.doors{grid-template-columns:1fr}.door:nth-child(n){padding:1.6rem 0}}
 
 .deadlines{list-style:none}.deadlines li{display:grid;grid-template-columns:11rem minmax(0,1fr) 11rem;gap:1.5rem;padding:1.4rem 0;border-top:1px solid var(--fg)}
 .deadlines p{margin:.35rem 0 0}.deadlines .date{font:400 1.05rem var(--head);margin:0;color:var(--quiet)}.deadlines .date strong{display:table;font-size:1.9rem;line-height:1.1;background:var(--fill);color:#fff;padding:.3rem .6rem;margin:0 0 .3rem}.deadlines h3 a{color:var(--fg)}.closed{opacity:.7}
