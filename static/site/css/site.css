@@ -25,7 +25,7 @@ a{color:var(--fg);text-decoration-color:var(--red);text-decoration-thickness:2px
 .brand{display:flex;gap:.7rem;align-items:center;color:var(--fg);text-decoration:none;font:600 1.15rem/1.1 var(--head)}
 .top nav{display:flex;align-items:center;gap:1.5rem}.top nav a:not(.btn){color:var(--fg);text-decoration:none;padding:.6rem 0}.top nav a:not(.btn):hover{color:var(--red)}
 .menu{display:none;min-height:44px;padding:0 1rem;background:none;border:2px solid var(--quiet);border-radius:6px;color:var(--fg);font:600 1rem var(--head)}
-@media(max-width:940px){.menu{display:block}.top nav{display:none;position:absolute;inset:84px 0 auto;background:var(--bg);flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1.25rem 1.5rem;border-top:1px solid var(--fg)}.top nav.open{display:flex}.top nav a:not(.btn){padding:.8rem 0;font-size:1.1rem}}
+@media(max-width:1180px){.menu{display:block}.top nav{display:none;position:absolute;inset:84px 0 auto;background:var(--bg);flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1.25rem 1.5rem;border-top:1px solid var(--fg)}.top nav.open{display:flex}.top nav a:not(.btn){padding:.8rem 0;font-size:1.1rem}}
 
 .hero{position:relative;isolation:isolate;background:var(--bg);color:var(--fg);min-height:min(820px,calc(100svh - 84px));display:grid;align-items:center;overflow:hidden}
 .hero picture,.poster,.stage,.stage canvas{position:absolute;inset:0;width:100%;height:100%}.poster{object-fit:cover}
@@ -105,4 +105,21 @@ input[aria-invalid=true],select[aria-invalid=true],textarea[aria-invalid=true]{b
 :root[data-theme=dark] .page-head:has(+.flush){border-bottom:0}
 .hero .wrap{z-index:1}.terminals,.tools{z-index:2}
 .brand img{height:62px;width:auto}.foot-logo{width:230px;margin-bottom:1.2rem}.violet :focus-visible,.btn:focus-visible{outline-color:var(--fg)}.violet :focus-visible{outline-color:#fff}
-@media(max-width:1080px){.top nav{gap:1rem}.brand img{height:54px}}
+@media(max-width:1260px){.top nav{gap:1rem}.brand img{height:54px}}
+
+/* Universities and the university check */
+.uni-cards{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:2.6rem 2rem}
+.uni-cards a{text-decoration:none}.uni-cards a:hover h3{text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px}
+.uni-cards img,.uni-name{width:100%;aspect-ratio:2/1;object-fit:cover;border-radius:4px 24px 4px 4px;margin-bottom:1rem}
+.uni-name{display:grid;place-items:center;background:var(--panel);border:1px solid var(--edge);font-size:1.6rem;font-weight:600;letter-spacing:.08em}
+.uni-cards p{margin:.4rem 0 .8rem;color:var(--quiet)}
+.uni-cards dl,.rows{margin:0}.uni-cards dl div,.rows div{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;border-top:1px solid var(--edge)}.uni-cards dt{flex:none}.uni-cards dd,.rows dd{margin:0;text-align:right}.uni-cards dl{font-size:.95rem}
+.after{margin:2.4rem 0 0}.page-head .actions{margin:1.6rem 0 0}.prose .uni-photo{margin-top:0;border-radius:4px 32px 4px 4px}
+.level{margin-bottom:3rem}.level:last-child{margin-bottom:0}.level h3{font-size:1.5rem;margin-bottom:.8rem}
+.scroll{overflow-x:auto}.majors{width:100%;border-collapse:collapse;min-width:38rem}.majors th,.majors td{text-align:left;padding:.7rem 1.2rem .7rem 0;border-top:1px solid var(--edge);vertical-align:top}.majors tbody th{font-weight:600;width:46%}.majors thead th{border-top:0;color:var(--quiet);font-weight:400}.majors td{white-space:nowrap}
+.halves{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:3rem 4.5rem}
+.uni-links{list-style:none;columns:2 18rem;margin-bottom:2.4rem}.uni-links li{padding:.35rem 0}
+#fit-result{outline:0;scroll-margin-top:110px}#fit-result>h2{margin:3.4rem 0 1rem}.fit .btn{margin-top:1.8rem}
+.fit-group{margin:2.4rem 0}.fit-group>h3{font-size:1.5rem;margin-bottom:.4rem}.fit-list{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,20rem),1fr));gap:1.2rem}
+.fit-list>li{border:1px solid var(--edge);background:var(--panel);padding:1.3rem 1.4rem;border-radius:4px 20px 4px 4px}.good .fit-list>li{border-color:var(--red)}.fit-list h3{margin-bottom:.6rem}.fit-list p{margin:0 0 .5rem}.fit-list ul{padding-left:1.1rem;margin-bottom:.5rem}
+@media(max-width:560px){.majors{min-width:0}.majors thead{position:absolute;left:-9999px}.majors tr{display:block;border-top:1px solid var(--edge);padding:.8rem 0}.majors th,.majors td{display:inline;border:0;padding:0;white-space:normal}.majors tbody th{display:block;width:auto;margin-bottom:.15rem}.majors td.none{display:none}.majors td:not(:last-child)::after{content:", "}}
